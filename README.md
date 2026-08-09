@@ -1,51 +1,31 @@
-<!-- HEADER BANNER / TYPING EFFECT -->
+<!-- TOP BANNER WITH DYNAMIC TYPING -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=61AFEF&width=435&lines=Hey+there!+%F0%9F%90%B1%E2%80%8D%F0%9F%91%93;I'm+a+Frontend+Developer;Building+responsive+web+apps;Always+learning+new+tech..." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&height=50&lines=Hi+%F0%9F%90%B1%E2%80%8D%F0%9F%91%93+I'm+Mohd+Sartaj;Full-Stack+Web+Developer;Building+Scalable+Web+Apps;Turning+Ideas+into+Clean+Code" alt="Typing Animation" />
 </h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mohdsartaj786&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-</p>
-
----
-
-### 👨‍💻 About Me
-
-- 🔭 Currently working on **Frontend Projects & UI Components**
-- 🌱 Learning **Advanced JavaScript & Modern Frameworks**
-- 💬 Ask me about **HTML, CSS, JavaScript, and C++**
-- ⚡ Fun fact: **I turn coffee into code ☕ code into bugs 🐛 bugs into features ✨**
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,cpp,git,github,vscode,tailwind" alt="Tech Stack" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohdsartaj786&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohdsartaj786&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://img.shields.io/github/followers/mohdsartaj786?label=Followers&style=for-the-badge&color=00F0FF&logo=github" alt="Followers"/>
+  <img src="https://komarev.com/ghpvc/?username=mohdsartaj786&label=Profile%20Views&color=7928CA&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohdsartaj786&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <a href="#-tech-stack"><img src="https://img.shields.io/badge/Focus-Full--Stack%20Dev-blueviolet?style=flat-square" /></a>
+  <a href="#-github-analytics"><img src="https://img.shields.io/badge/Code-Clean%20%26%20Modern-brightgreen?style=flat-square" /></a>
 </p>
 
 ---
 
-### 🌐 Connect with Me
-
-<p align="left">
-  <a href="https://github.com/mohdsartaj786" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:youremail@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Header Divider"/>
 </p>
+
+### 💫 About Me
+
+```javascript
+const mohdSartaj = {
+  code: ["JavaScript", "React", "Node.js", "Express", "MongoDB", "C++"],
+  tools: ["Git", "GitHub", "VS Code", "Postman", "Tailwind CSS"],
+  architecture: ["REST APIs", "MVC", "Responsive UI/UX"],
+  currentFocus: "Mastering Full-Stack Ecosystem & System Design",
+  funFact: "I debug code faster than my morning coffee kicks in! ☕"
+};
