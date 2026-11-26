@@ -1,38 +1,31 @@
-<!-- Luxury Animated Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=210&section=header&text=Mohd%20Sartaj%20Hashmi&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Frontend%20%26%20Full-Stack%20Web%20Developer%20%7C%20UI%2FUX%20Craftsman&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
-</div>
 
-<!-- Typing Animation -->
-<div align="center">
-  <a href="https://mohdsartaj786.github.io/portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Luxury+Dark-Mode+Web+Experiences;Crafting+Responsive+UIs+with+HTML%2C+CSS+%26+JS;Full-Stack+Apps+with+React%2C+Node.js+%26+MySQL;Open+for+Frontend+%26+Full-Stack+Opportunities" alt="Typing SVG" />
-  </a>
-</div>
+<sub>AN EDITORIAL PROFILE · MOHDSARTAJ786</sub>
+
+<br/><br/>
+
+<!-- Emerald Editorial Hero Card -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:082F2C,50:0F4C45,100:082F2C&height=200&section=header&text=Mohd%20Sartaj%20Hashmi&fontSize=40&fontColor=FFFFFF&fontAlignY=40&desc=Crafting%20clean%2C%20responsive%20%26%20modern%20web%20experiences.&descAlignY=66&descSize=15&descColor=6EE7B7" width="100%" />
 
 <br/>
 
-<!-- Top Call-to-Action Luxury Buttons -->
-<div align="center">
-  <a href="https://mohdsartaj786.github.io/portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_EXPLORE_LIVE_PORTFOLIO-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Live Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/mohd-sartaj-hashmi-067419397/" target="_blank">
-    <img src="https://img.shields.io/badge/💼_CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
+<!-- Editorial Tech Pills -->
+<p>
+  <img src="https://img.shields.io/badge/HTML5-0B2523?style=flat-square&logo=html5&logoColor=6EE7B7" />
+  <img src="https://img.shields.io/badge/CSS3-0B2523?style=flat-square&logo=css3&logoColor=6EE7B7" />
+  <img src="https://img.shields.io/badge/JavaScript-0B2523?style=flat-square&logo=javascript&logoColor=6EE7B7" />
+  <img src="https://img.shields.io/badge/React-0B2523?style=flat-square&logo=react&logoColor=6EE7B7" />
+  <img src="https://img.shields.io/badge/Node.js-0B2523?style=flat-square&logo=nodedotjs&logoColor=6EE7B7" />
+  <img src="https://img.shields.io/badge/Java-0B2523?style=flat-square&logo=openjdk&logoColor=6EE7B7" />
+  <img src="https://img.shields.io/badge/MySQL-0B2523?style=flat-square&logo=mysql&logoColor=6EE7B7" />
+</p>
 
-<br/>
+<!-- Terminal ASCII Wordmark Box -->
+```text
+● ● ●                                         mohdsartaj786@github: ~$ ./wordmark.sh --name
 
----
-
-### ✦ About Me
-
-```typescript
-const sartaj = {
-  role: "Frontend & Full-Stack Web Developer",
-  education: "BCA @ Microtek College of Management & Technology, Varanasi",
-  designPhilosophy: "Minimalist Dark Mode, Glassmorphism & High-Performance UI",
-  currentlyBuilding: ["TravelBharat", "AuraNet Digital", "PIXORA", "ReWear"],
-  goal: "Engineering clean, scalable web products with memorable user experiences"
-};
+   SSSSSSS     AAA     RRRRRRR   TTTTTTTTT     AAA          JJJJJJJ
+  SS         AA   AA   RR    RR     TT       AA   AA           JJ
+   SSSSSS   AAAAAAAAA  RRRRRRR      TT      AAAAAAAAA          JJ
+        SS  AA     AA  RR   RR      TT      AA     AA      JJ  JJ
+  SSSSSSS   AA     AA  RR    RR     TT      AA     AA       JJJJ
